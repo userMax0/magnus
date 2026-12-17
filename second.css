@@ -1,0 +1,143 @@
+
+/* Universal Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    background-color: #f94d90;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+}
+
+/* Parent Container */
+
+.Parent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+    gap: 30px;
+}
+
+/* Question Box */
+
+.Child {
+    background-color: orangered;
+    color: #fab460;
+
+    width: min(500px, 90vw);
+    min-height: 130px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: -10px 5px 20px rgba(0, 0, 0, 0.3);
+
+    opacity: 0;
+    transform: translateY(30px);
+
+    transition: all 1s ease;
+}
+
+/* Question Text */
+
+.Child h2 {
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* Show Question */
+
+.Child.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Buttons Container */
+
+.Buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+    width: min(500px, 90vw);
+
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition: all 1s ease;
+}
+
+/* Show Buttons */
+
+.Buttons.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Individual Buttons */
+
+.Buttons a {
+    flex: 1;
+    min-width: 0;
+
+    padding: 15px 10px;
+
+    background-color: orangered;
+    color: white;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.Buttons a:hover {
+    background-color: #ff702e;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 400px) {
+
+    .Buttons {
+        gap: 10px;
+    }
+
+    .Buttons a {
+        font-size: 14px;
+        padding: 13px 5px;
+    }
+
+    .Child h2 {
+        font-size: 20px;
+    }
+
+}

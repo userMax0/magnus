@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Small Question</title>
+
+    <link rel="stylesheet" href="second.css">
+</head>
+
+<body>
+
+    <div class="Parent">
+
+        <!-- Question Box -->
+        <div class="Child" id="box1">
+            <h2>
+                If you're free then
+                kya humlog baat kr skte h..??
+            </h2>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="Buttons" id="buttons">
+
+            <a href="yes.html">
+                Haan, sure! ❤️
+            </a>
+
+            <a href="no.html">
+                Nhii
+            </a>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // Question Animation
+        setTimeout(() => {
+            document.getElementById("box1").classList.add("show");
+        }, 1000);
+
+        // Buttons Animation
+        setTimeout(() => {
+            document.getElementById("buttons").classList.add("show");
+        }, 2500);
+
+    </script>
+
+</body>
+</html>
+

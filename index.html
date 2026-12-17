@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="Parent">
+
+        <!-- First Message -->
+        <div class="Child" id="box1">
+            <h2>Hi...</h2>
+        </div>
+
+        <!-- Second Message -->
+        <div class="Child" id="box2">
+            <h2>Kitni thand h naahh..</h2>
+        </div>
+
+        <!-- Third Message -->
+        <div class="Child" id="box3">
+            <h2>
+                Toh kaisi ho aap es thand me..??
+                Aur aapka training kaisa chal rha h..??
+            </h2>
+        </div>
+
+        <!-- Next Button -->
+        <div class="Button" id="buttons">
+            <a href="second.html">Next</a>
+        </div>
+
+    </div>
+
+    <script>
+
+        // First message after 2 seconds
+        setTimeout(() => {
+            document.getElementById("box1").classList.add("show");
+        }, 2000);
+
+        // Second message after 5 seconds
+        setTimeout(() => {
+            document.getElementById("box2").classList.add("show");
+        }, 5000);
+
+        // Third message after 8 seconds
+        setTimeout(() => {
+            document.getElementById("box3").classList.add("show");
+        }, 8000);
+
+        // Next button after 10 seconds
+        setTimeout(() => {
+            document.getElementById("buttons").classList.add("show-btn");
+        }, 10000);
+
+    </script>
+
+</body>
+</html>
